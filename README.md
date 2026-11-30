@@ -30,6 +30,7 @@ ordinary comments, so every file here is plain `.js` that runs as it is.
 | [`result.js`](src/result.js) | a sum type (`Ok \| Err`) and narrowing with `::narrow` | the fallback `"one"` is not a Number |
 | [`pipeline.js`](src/pipeline.js) | a typed `pipe` that checks each link | `format` gives a String, `withVat` wants a Number |
 | [`ramda.js`](src/ramda.js) | Ramda without a single annotation, typed by [`hm-types/ramda.hm`](hm-types/ramda.hm) | `sum` gives a Number, `toUpper` wants a String |
+| [`guide.js`](src/guide.js) | code from the [Mostly Adequate Guide](https://github.com/MostlyAdequate/mostly-adequate-guide): `curry`, `compose`, a `Functor` `map` and `Maybe` | the `dasherize` bug from chapter 5, a status typo, and a `Maybe Number` that should be a `Maybe String` |
 
 Things to try:
 
